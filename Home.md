@@ -3,18 +3,18 @@ Welcome to the Create Integration section added by **OC2R: Create**! This sectio
 
 ## Items
 This section lists all items with attached devices for the computers to access when installed!
-- [Redstone Link Card](https://github.com/TechTastic/oc2r-create/wiki/item/redstone_link.md)
+- [Redstone Link Card](https://github.com/TechTastic/oc2r-create/wiki/Redstone-Link-Card)
 
 ## Blocks
 This section lists all blocks with attached devices for the computers to access!
-- [Display Link](https://github.com/TechTastic/oc2r-create/wiki/block/display_link.md)
-- [Frogport](https://github.com/TechTastic/oc2r-create/wiki/block/frogport.md)
-- [Packager](https://github.com/TechTastic/oc2r-create/wiki/block/packager.md)
-- [Postbox](https://github.com/TechTastic/oc2r-create/wiki/block/postbox.md)
-- [Redstone Requester](https://github.com/TechTastic/oc2r-create/wiki/block/redstone_requester.md)
-- [Repackager](https://github.com/TechTastic/oc2r-create/wiki/block/repackager.md)
-- [Sequenced Gearshift](https://github.com/TechTastic/oc2r-create/wiki/block/sequenced_gearshift.md)
-- [Rotation Speed Controller](https://github.com/TechTastic/oc2r-create/wiki/block/rotation_speed_controller.md)
+- [Display Link](https://github.com/TechTastic/oc2r-create/wiki/Display-Link)
+- [Frogport](https://github.com/TechTastic/oc2r-create/wiki/Frogport)
+- [Packager](https://github.com/TechTastic/oc2r-create/wiki/Packager)
+- [Postbox](https://github.com/TechTastic/oc2r-create/wiki/Postbox)
+- [Redstone Requester](https://github.com/TechTastic/oc2r-create/wiki/Redstone-Requester)
+- [Repackager](https://github.com/TechTastic/oc2r-create/wiki/Repackager)
+- [Sequenced Gearshift](https://github.com/TechTastic/oc2r-create/wiki/Sequenced-Gearshift)
+- [Rotation Speed Controller](https://github.com/TechTastic/oc2r-create/wiki/Rotation-Speed-Controller)
 - [Speedometer](https://github.com/TechTastic/oc2r-create/wiki/block/speedometer.md)
 - [Stock Ticker](https://github.com/TechTastic/oc2r-create/wiki/block/stock_ticker.md)
 - [Stressometer](https://github.com/TechTastic/oc2r-create/wiki/block/stressometer.md)

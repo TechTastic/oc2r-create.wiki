@@ -5,10 +5,11 @@
 This device allows the computer to customize and output its own Redstone Link frequency.
 
 This is an example of how to access the device.
-
-*local d = require("devices")*
-*local link = d:find("redstone_link")*
-*link:setTransmittedStrength(15)*
+```lua
+local d = require("devices")
+local link = d:find("redstone_link")
+link:setTransmittedStrength(15)
+```
 
 ## API
 Device name: *redstone_link*

@@ -7,7 +7,9 @@ This section lists all items with attached devices for the computers to access w
 
 ## Blocks
 This section lists all blocks with attached devices for the computers to access!
+- [Creative Motor](https://github.com/TechTastic/oc2r-create/wiki/Creative-Motor)
 - [Display Link](https://github.com/TechTastic/oc2r-create/wiki/Display-Link)
+- [Weighted Ejector](https://github.com/TechTastic/oc2r-create/wiki/Weighted-Ejector)
 - [Frogport](https://github.com/TechTastic/oc2r-create/wiki/Frogport)
 - [Packager](https://github.com/TechTastic/oc2r-create/wiki/Packager)
 - [Postbox](https://github.com/TechTastic/oc2r-create/wiki/Postbox)
